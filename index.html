@@ -1,0 +1,505 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Plan, Save and Invest Online | Get high returns | Cowrywise</title>
+  <meta name="description" content="Cowrywise helps Nigerians save and invest money regularly. One app. All your savings and investment needs."/>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@300;400;500;600;700;800&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,400&display=swap" rel="stylesheet"/>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar navbar-expand-lg cw-nav" id="mainNav">
+    <div class="container">
+      <a class="navbar-brand cw-logo" href="index.html">
+        <svg width="140" height="32" viewBox="0 0 140 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <circle cx="16" cy="16" r="16" fill="#0067f5"/>
+          <path d="M16 8C11.582 8 8 11.582 8 16C8 20.418 11.582 24 16 24C18.4 24 20.56 22.98 22.08 21.34L19.6 19.26C18.68 20.26 17.4 20.88 16 20.88C13.3 20.88 11.12 18.7 11.12 16C11.12 13.3 13.3 11.12 16 11.12C17.4 11.12 18.68 11.74 19.6 12.74L22.08 10.66C20.56 9.02 18.4 8 16 8Z" fill="white"/>
+        </svg>
+        <span>cowrywise</span>
+      </a>
+
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav mx-auto align-items-lg-center">
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown">Personal</a>
+            <ul class="dropdown-menu cw-dropdown">
+              <li><a class="dropdown-item" href="#">
+                <div class="dd-icon">💰</div>
+                <div><strong>Savings</strong><span>Save and earn amazing returns</span></div>
+              </a></li>
+              <li><a class="dropdown-item" href="#">
+                <div class="dd-icon">📈</div>
+                <div><strong>Mutual Funds</strong><span>Grow your wealth without chasing charts</span></div>
+              </a></li>
+              <li><a class="dropdown-item" href="#">
+                <div class="dd-icon">🏛️</div>
+                <div><strong>Stocks <span class="badge-new">NEW!</span></strong><span>Own a slice of Nigeria's top companies</span></div>
+              </a></li>
+            </ul>
+          </li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown">Business</a>
+            <ul class="dropdown-menu cw-dropdown">
+              <li><a class="dropdown-item" href="#">
+                <div class="dd-icon">🌱</div>
+                <div><strong>Sprout</strong><span>Put your business idle cash to work</span></div>
+              </a></li>
+            </ul>
+          </li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown">Developer</a>
+            <ul class="dropdown-menu cw-dropdown">
+              <li><a class="dropdown-item" href="#">
+                <div class="dd-icon">🔧</div>
+                <div><strong>Embed</strong><span>Offer investment services in your app</span></div>
+              </a></li>
+            </ul>
+          </li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown">Learn</a>
+            <ul class="dropdown-menu cw-dropdown">
+              <li><a class="dropdown-item" href="#"><div class="dd-icon">📚</div><div><strong>Blog</strong><span>Announcements, articles and stories</span></div></a></li>
+              <li><a class="dropdown-item" href="#"><div class="dd-icon">❓</div><div><strong>Help Center</strong><span>Everything you need to use Cowrywise</span></div></a></li>
+            </ul>
+          </li>
+        </ul>
+
+        <div class="d-flex align-items-center gap-3 mt-3 mt-lg-0">
+          <a href="login.html" class="cw-btn-ghost">Log in</a>
+          <a href="signup.html" class="cw-btn-primary">Sign up for free</a>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="cw-hero">
+    <div class="hero-bg-blob"></div>
+    <div class="container">
+      <div class="row align-items-center min-vh-hero">
+        <div class="col-lg-6 hero-content">
+          <div class="hero-badge">🇳🇬 Trusted by 2M+ Nigerians</div>
+          <h1 class="hero-title">Watch your money<br><span class="hero-accent">do more</span></h1>
+          <p class="hero-sub">One app. All your savings and investment needs. Trusted by individuals, HNIs, and corporates.</p>
+          <div class="hero-cta">
+            <a href="signup.html" class="cw-btn-primary cw-btn-lg">Start building wealth ↗</a>
+            <div class="hero-app-links">
+              <a href="#" class="app-link">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M3.18 23.76c.3.17.64.24.99.24.37 0 .75-.1 1.09-.3l14.48-8.37-3.3-3.3-13.26 11.73zM.22 1.65C.08 1.97 0 2.34 0 2.77v18.47c0 .43.08.8.22 1.11l.11.11 10.35-10.35v-.25L.33 1.54l-.11.11zM20.7 10.02L17.4 8.1l-3.62 3.62 3.62 3.62 3.31-1.93c.95-.55.95-1.44 0-1.99zM4.16.54L18.64 8.9l-3.3 3.3-11.18-11.66z"/></svg>
+                Google Play
+              </a>
+              <a href="#" class="app-link">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/></svg>
+                App Store
+              </a>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-6 hero-visual">
+          <div class="phone-mockup-wrap">
+            <div class="phone-mockup">
+              <div class="phone-screen">
+                <div class="phone-header">
+                  <div class="phone-greeting">Good morning, Chidi 👋</div>
+                  <div class="phone-balance-label">Total Portfolio</div>
+                  <div class="phone-balance">₦2,487,350.00</div>
+                  <div class="phone-returns">+₦187,350 (8.1%) this year</div>
+                </div>
+                <div class="phone-cards">
+                  <div class="phone-card savings">
+                    <div class="pc-icon">💰</div>
+                    <div class="pc-label">Savings</div>
+                    <div class="pc-value">₦1,200,000</div>
+                    <div class="pc-tag">+12.5% p.a.</div>
+                  </div>
+                  <div class="phone-card mutual">
+                    <div class="pc-icon">📈</div>
+                    <div class="pc-label">Mutual Funds</div>
+                    <div class="pc-value">₦850,000</div>
+                    <div class="pc-tag">+18.2% p.a.</div>
+                  </div>
+                  <div class="phone-card stocks">
+                    <div class="pc-icon">🏛️</div>
+                    <div class="pc-label">Stocks</div>
+                    <div class="pc-value">₦437,350</div>
+                    <div class="pc-tag">+9.4% p.a.</div>
+                  </div>
+                </div>
+                <div class="phone-chart">
+                  <svg viewBox="0 0 200 60" preserveAspectRatio="none">
+                    <defs>
+                      <linearGradient id="chartGrad" x1="0" y1="0" x2="0" y2="1">
+                        <stop offset="0%" stop-color="#0067f5" stop-opacity="0.3"/>
+                        <stop offset="100%" stop-color="#0067f5" stop-opacity="0"/>
+                      </linearGradient>
+                    </defs>
+                    <path d="M0,50 L20,45 L40,40 L60,35 L80,28 L100,25 L120,18 L140,15 L160,10 L180,8 L200,5 L200,60 L0,60 Z" fill="url(#chartGrad)"/>
+                    <path d="M0,50 L20,45 L40,40 L60,35 L80,28 L100,25 L120,18 L140,15 L160,10 L180,8 L200,5" fill="none" stroke="#0067f5" stroke-width="2"/>
+                  </svg>
+                </div>
+              </div>
+            </div>
+            <div class="float-badge badge-1">
+              <span class="fb-emoji">🔒</span>
+              <div><strong>SEC Licensed</strong><br><small>Fund Manager</small></div>
+            </div>
+            <div class="float-badge badge-2">
+              <span class="fb-emoji">⚡</span>
+              <div><strong>2M+ Users</strong><br><small>Active investors</small></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- STATS STRIP -->
+  <section class="cw-stats">
+    <div class="container">
+      <div class="row text-center">
+        <div class="col-6 col-md-3">
+          <div class="stat-num">₦200B+</div>
+          <div class="stat-label">Assets Under Management</div>
+        </div>
+        <div class="col-6 col-md-3">
+          <div class="stat-num">2M+</div>
+          <div class="stat-label">Registered Users</div>
+        </div>
+        <div class="col-6 col-md-3">
+          <div class="stat-num">18%+</div>
+          <div class="stat-label">Average Annual Returns</div>
+        </div>
+        <div class="col-6 col-md-3">
+          <div class="stat-num">2017</div>
+          <div class="stat-label">Founded & Trusted Since</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- HOW GROW -->
+  <section class="cw-section cw-how">
+    <div class="container">
+      <div class="section-label">What we offer</div>
+      <h2 class="section-title">How would you like to grow?</h2>
+      <p class="section-sub">All your wealth-building tools, finally in one app. Save automatically for the things you care about and grow your wealth the smart way.</p>
+      <div class="row g-4 mt-4">
+        <div class="col-md-4">
+          <div class="cw-card savings-card">
+            <div class="card-icon">💰</div>
+            <h3>Savings</h3>
+            <p>Automate savings for your important goals, from simple milestones to big dreams and earn steady returns.</p>
+            <div class="card-rate">Up to <strong>15% p.a.</strong></div>
+            <a href="signup.html" class="card-link">Start saving →</a>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="cw-card funds-card">
+            <div class="card-icon">📈</div>
+            <h3>Mutual Funds</h3>
+            <p>Smart returns without guesswork. Our mutual funds handle it, letting you focus on your goals.</p>
+            <div class="card-rate">Up to <strong>22% p.a.</strong></div>
+            <a href="signup.html" class="card-link">Start investing →</a>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="cw-card stocks-card">
+            <div class="card-icon">🏛️</div>
+            <h3>Stocks</h3>
+            <p>Co-own Nigeria's top companies, from market leaders to newcomers and grow with them.</p>
+            <div class="card-rate"><strong>NSE Listed</strong> companies</div>
+            <a href="signup.html" class="card-link">Buy stocks →</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TRUST SECTION -->
+  <section class="cw-section cw-trust">
+    <div class="container">
+      <div class="row align-items-center g-5">
+        <div class="col-lg-6">
+          <div class="section-label">Built on trust</div>
+          <h2 class="section-title">Built on trust.<br>Backed by results.</h2>
+          <p class="section-body">We handle money the way it should be, <strong>responsibly</strong>. We're regulated by the SEC and built for transparency. No hidden tricks, no risky plays, just access to assets designed to grow your wealth the right way.</p>
+          <div class="trust-badges">
+            <div class="trust-badge">
+              <div class="tb-icon">🏛️</div>
+              <div><strong>SEC Licensed</strong><br><small>License #1940</small></div>
+            </div>
+            <div class="trust-badge">
+              <div class="tb-icon">🔐</div>
+              <div><strong>Bank-grade Security</strong><br><small>256-bit encryption</small></div>
+            </div>
+            <div class="trust-badge">
+              <div class="tb-icon">✅</div>
+              <div><strong>NDPC Compliant</strong><br><small>Data protection verified</small></div>
+            </div>
+          </div>
+          <a href="signup.html" class="cw-btn-primary mt-4 d-inline-block">Start investing</a>
+        </div>
+        <div class="col-lg-6">
+          <div class="trust-visual">
+            <div class="trust-card-big">
+              <div class="tcb-header">
+                <span>Portfolio Overview</span>
+                <span class="tcb-positive">+18.2%</span>
+              </div>
+              <div class="tcb-chart">
+                <svg viewBox="0 0 300 120" preserveAspectRatio="none" width="100%" height="100">
+                  <defs>
+                    <linearGradient id="trustGrad" x1="0" y1="0" x2="0" y2="1">
+                      <stop offset="0%" stop-color="#0067f5" stop-opacity="0.2"/>
+                      <stop offset="100%" stop-color="#0067f5" stop-opacity="0"/>
+                    </linearGradient>
+                  </defs>
+                  <path d="M0,100 C20,90 40,80 60,70 S100,55 120,45 S160,30 180,22 S220,12 240,8 S270,5 300,3 L300,120 L0,120 Z" fill="url(#trustGrad)"/>
+                  <path d="M0,100 C20,90 40,80 60,70 S100,55 120,45 S160,30 180,22 S220,12 240,8 S270,5 300,3" fill="none" stroke="#0067f5" stroke-width="2.5"/>
+                  <circle cx="300" cy="3" r="4" fill="#0067f5"/>
+                </svg>
+              </div>
+              <div class="tcb-stats">
+                <div><span>Invested</span><strong>₦5,000,000</strong></div>
+                <div><span>Returns</span><strong class="positive">+₦910,000</strong></div>
+                <div><span>Duration</span><strong>12 months</strong></div>
+              </div>
+            </div>
+            <div class="trust-pill">
+              <span>🔒</span> Your money is safe and insured
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURES MARQUEE -->
+  <section class="cw-marquee">
+    <div class="marquee-track">
+      <div class="marquee-inner">
+        <span>Automate and build my savings</span>
+        <span class="dot">•</span>
+        <span>Access Naira & USD investments</span>
+        <span class="dot">•</span>
+        <span>Get better returns on my money</span>
+        <span class="dot">•</span>
+        <span>Invest my business cash</span>
+        <span class="dot">•</span>
+        <span>Invest in mutual funds easily</span>
+        <span class="dot">•</span>
+        <span>Invest in stocks</span>
+        <span class="dot">•</span>
+        <span>Automate and build my savings</span>
+        <span class="dot">•</span>
+        <span>Access Naira & USD investments</span>
+        <span class="dot">•</span>
+        <span>Get better returns on my money</span>
+        <span class="dot">•</span>
+        <span>Invest my business cash</span>
+        <span class="dot">•</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- TIME IS MONEY CALCULATOR -->
+  <section class="cw-section cw-calculator">
+    <div class="container">
+      <div class="section-label">Calculator</div>
+      <h2 class="section-title">Time really is money</h2>
+      <p class="section-sub"><strong>Sometimes the best time to invest was yesterday. The next best? Today.</strong> See how your money could've grown and why waiting costs more than you think.</p>
+
+      <div class="calc-box">
+        <div class="row g-4">
+          <div class="col-md-4">
+            <label class="calc-label">Investment Amount</label>
+            <div class="calc-input-wrap">
+              <span class="calc-prefix">₦</span>
+              <input type="number" id="calcAmount" class="calc-input" value="100000" min="1000"/>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <label class="calc-label">How long ago?</label>
+            <div class="btn-group-calc">
+              <button class="calc-tab active" data-years="1">1 year ago</button>
+              <button class="calc-tab" data-years="3">3 years ago</button>
+              <button class="calc-tab" data-years="5">5 years ago</button>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <label class="calc-label">Type</label>
+            <div class="btn-group-calc">
+              <button class="calc-tab active" data-type="once">Once</button>
+              <button class="calc-tab" data-type="monthly">Monthly</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="row g-4 mt-2 calc-results">
+          <div class="col-md-4">
+            <div class="calc-result-card highlight">
+              <div class="crc-label">You'd have today</div>
+              <div class="crc-value" id="totalValue">₦0</div>
+              <div class="crc-tag">On Cowrywise</div>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="calc-result-card">
+              <div class="crc-label">Total returns earned</div>
+              <div class="crc-value positive" id="returnsValue">₦0</div>
+              <div class="crc-tag">Investment gains</div>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="calc-result-card muted">
+              <div class="crc-label">With your bank</div>
+              <div class="crc-value" id="bankValue">₦0</div>
+              <div class="crc-tag">At ~4% p.a.</div>
+            </div>
+          </div>
+        </div>
+        <p class="calc-disclaimer">Estimations are based on the average performance of conservative mutual funds on Cowrywise from 2019. Calculation excludes processing fees.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section class="cw-section cw-testimonials">
+    <div class="container">
+      <div class="section-label">Social proof</div>
+      <h2 class="section-title">Millions of customers<br>can't be wrong</h2>
+      <p class="section-sub">Your goals are personal. That's why over two million Nigerians trust Cowrywise to help them grow, their way.</p>
+
+      <div class="testimonials-grid">
+        <div class="testi-card">
+          <div class="testi-avatar">M</div>
+          <div class="testi-stars">★★★★★</div>
+          <p>"It impacted my finances positively. Cowrywise made it super easy to start investing without any prior knowledge."</p>
+          <div class="testi-author">Moyosoluwa <span>• customer since '21</span></div>
+        </div>
+        <div class="testi-card featured">
+          <div class="testi-avatar">C</div>
+          <div class="testi-stars">★★★★★</div>
+          <p>"Makes my money work for me. The automated savings feature changed how I think about personal finance entirely."</p>
+          <div class="testi-author">Conscience <span>• customer since '20</span></div>
+        </div>
+        <div class="testi-card">
+          <div class="testi-avatar">F</div>
+          <div class="testi-stars">★★★★★</div>
+          <p>"Helped improve my saving habits. I've hit 3 major financial goals I set on the platform this year."</p>
+          <div class="testi-author">Funmilola <span>• customer since '20</span></div>
+        </div>
+        <div class="testi-card">
+          <div class="testi-avatar">O</div>
+          <div class="testi-stars">★★★★★</div>
+          <p>"Helped me stay consistent. The reminders and automated deductions made investing effortless."</p>
+          <div class="testi-author">Oyindamola <span>• customer since '23</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA SECTION -->
+  <section class="cw-cta">
+    <div class="container text-center">
+      <p class="cta-sub">Your future won't wait.</p>
+      <h2 class="cta-title">Start growing today</h2>
+      <p class="cta-body">Trusted by millions of Nigerians like you.</p>
+      <a href="signup.html" class="cw-btn-white cw-btn-lg">Create a free account →</a>
+      <div class="cta-app-links mt-4">
+        <a href="#" class="app-link-white">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M3.18 23.76c.3.17.64.24.99.24.37 0 .75-.1 1.09-.3l14.48-8.37-3.3-3.3-13.26 11.73zM.22 1.65C.08 1.97 0 2.34 0 2.77v18.47c0 .43.08.8.22 1.11l.11.11 10.35-10.35v-.25L.33 1.54l-.11.11zM20.7 10.02L17.4 8.1l-3.62 3.62 3.62 3.62 3.31-1.93c.95-.55.95-1.44 0-1.99zM4.16.54L18.64 8.9l-3.3 3.3-11.18-11.66z"/></svg>
+          Get it on Play Store
+        </a>
+        <a href="#" class="app-link-white">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/></svg>
+          Download on App Store
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="cw-footer">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-lg-3">
+          <a class="cw-logo d-flex align-items-center gap-2 mb-3" href="index.html" style="text-decoration:none">
+            <svg width="32" height="32" viewBox="0 0 32 32" fill="none"><circle cx="16" cy="16" r="16" fill="#0067f5"/><path d="M16 8C11.582 8 8 11.582 8 16C8 20.418 11.582 24 16 24C18.4 24 20.56 22.98 22.08 21.34L19.6 19.26C18.68 20.26 17.4 20.88 16 20.88C13.3 20.88 11.12 18.7 11.12 16C11.12 13.3 13.3 11.12 16 11.12C17.4 11.12 18.68 11.74 19.6 12.74L22.08 10.66C20.56 9.02 18.4 8 16 8Z" fill="white"/></svg>
+            <span style="font-family:'Sora',sans-serif;font-weight:700;font-size:1.1rem;color:#fff">cowrywise</span>
+          </a>
+          <p class="footer-tagline">Helping Nigerians save and invest money regularly since 2017.</p>
+          <div class="footer-socials">
+            <a href="#" aria-label="Twitter">𝕏</a>
+            <a href="#" aria-label="Instagram">📸</a>
+            <a href="#" aria-label="Facebook">f</a>
+            <a href="#" aria-label="YouTube">▶</a>
+          </div>
+        </div>
+        <div class="col-6 col-md-3 col-lg-2 offset-lg-1">
+          <h6 class="footer-head">Company</h6>
+          <ul class="footer-links">
+            <li><a href="#">About Us</a></li>
+            <li><a href="#">Press</a></li>
+            <li><a href="#">Careers</a></li>
+            <li><a href="#">Privacy</a></li>
+            <li><a href="#">Terms</a></li>
+          </ul>
+        </div>
+        <div class="col-6 col-md-3 col-lg-2">
+          <h6 class="footer-head">Product</h6>
+          <ul class="footer-links">
+            <li><a href="#">Savings</a></li>
+            <li><a href="#">Mutual Funds</a></li>
+            <li><a href="#">Stocks</a></li>
+            <li><a href="#">Sprout</a></li>
+            <li><a href="#">Embed API</a></li>
+            <li><a href="#">Halal</a></li>
+          </ul>
+        </div>
+        <div class="col-6 col-md-3 col-lg-2">
+          <h6 class="footer-head">Resources</h6>
+          <ul class="footer-links">
+            <li><a href="#">Security</a></li>
+            <li><a href="#">FAQs</a></li>
+            <li><a href="#">Blog</a></li>
+            <li><a href="#">Glossary</a></li>
+            <li><a href="#">Estimate interest</a></li>
+          </ul>
+        </div>
+        <div class="col-6 col-md-3 col-lg-2">
+          <h6 class="footer-head">Contact</h6>
+          <ul class="footer-links">
+            <li><a href="mailto:support@cowrywise.com">support@cowrywise.com</a></li>
+            <li><a href="tel:07000COWRYWISE">07000COWRYWISE</a></li>
+            <li><a href="#">WhatsApp</a></li>
+          </ul>
+          <div class="footer-sec-badge mt-3">
+            <div class="sec-icon">🏛️</div>
+            <div><small><strong>SEC Licensed</strong><br>Fund Manager #1940</small></div>
+          </div>
+        </div>
+      </div>
+
+      <hr class="footer-divider"/>
+      <div class="footer-bottom">
+        <p class="footer-legal">Cowrywise Financial Technology Limited ("Cowrywise") is a Fund/Portfolio Manager duly licensed by the Securities and Exchange Commission (SEC) of Nigeria, with License #1940. Our mutual funds are managed by our fund management partners and made available through our web and mobile applications. Any historical returns or expected returns are hypothetical in nature.</p>
+        <p class="footer-copy">© 2026 Cowrywise Financial Technology. All rights reserved. RC 1419869. 🇳🇬 5C Reverend Ogunbiyi Street, Ikeja GRA, Lagos Nigeria.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>
